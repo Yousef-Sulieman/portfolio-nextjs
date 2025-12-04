@@ -1,0 +1,61 @@
+/* تنسيقات CSS الإضافية التي تتطلب CSS Module */
+.home_btns {
+}
+.home_social {
+}
+.heroImage {
+  /* التنسيقات الأساسية */
+  width: 30%;
+  height: 100%;
+  border: 2px solid #8750f7;
+  border-radius: 40px; /* لضمان تطابق الحدود */
+  transition: transform 0.6s, box-shadow 0.6s; /* لـ hover */
+  position: relative;
+  overflow: hidden;
+}
+.heroImage img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+/* تنسيقات العنصر الزائف (يُطبق على العنصر الذي يحتوي على before:) */
+.heroImage::after {
+  content: "Sulieman"; /* النص الذي سيظهر */
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #dedede; /* لون النص */
+  height: 100%;
+  width: 100%;
+  background-color: #070609d7; /* خلفية شفافة داكنة */
+  border-radius: 40px;
+  font-size: clamp(1.5rem, 5vw, 4rem);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-transform: uppercase;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif; /* خط النص */
+  letter-spacing: clamp(2px, 0.8vw, 10px);
+
+  transform: rotate(120deg); /* تدوير مبدئي للعنصر */
+  transform-origin: left bottom; /* نقطة الأصل للتدوير */
+  transition: 1s ease-in-out; /* تأثير الانتقال للعنصر الزائف */
+  border: 2px solid #8750f7; /* حدود العنصر الزائف */
+}
+
+/* التدوير المبدئي (120deg) والتحويم (0deg) */
+
+.heroImage:hover::after {
+  transform: rotate(0deg); /* عند التحويم، يعود العنصر الزائف لوضعه الطبيعي */
+}
+
+.heroImage:hover {
+  transform: translateY(-8px) scale(1.02); /* عند التحويم، الصورة تتحرك للأعلى قليلاً وتكبر */
+}
+
+@media screen and (max-width: 1200px) {
+  .heroImage {
+    width: 60%;
+  }
+}
