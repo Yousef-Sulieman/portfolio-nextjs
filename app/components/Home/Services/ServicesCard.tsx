@@ -1,7 +1,7 @@
 import React from "react";
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 type Props = {
-  icon: string;
+  icon: StaticImageData;
   name: string;
   description: string;
 };

@@ -1,9 +1,9 @@
 import React from "react";
 import ServicesCard from "./ServicesCard";
-import s1 from "../../../../public/images/s1.png";
-import s2 from "../../../../public/images/s2.png";
-import s3 from "../../../../public/images/s3.png";
-import s4 from "../../../../public/images/s4.png";
+import s1 from "@/public/images/s1.png";
+import s2 from "@/public/images/s2.png";
+import s3 from "@/public/images/s3.png";
+import s4 from "@/public/images/s4.png";
 
 const Services = () => {
   return (
